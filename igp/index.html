@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/website-svog-pyrbaum-dev/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta
+      name="description"
+      content="Erfahre mehr über IGP-Hundesport und unser Training in Fährtenarbeit und Unterordnung beim Hundesport Pyrbaum."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>IGP-Hundesport – Hundesport Pyrbaum</title>
+    <link rel="stylesheet" href="/website-svog-pyrbaum-dev/css/base.css" />
+    <link rel="stylesheet" href="/website-svog-pyrbaum-dev/igp/igp.css" />
+    <style>.site-footer {
+  background: #f6f5f0;
+  border-top: 1px solid #e3e5dc;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px 40px;
+  padding: 30px 6.2%;
+  display: flex;
+}
+.footer-identity {
+  min-width: 0;
+}
+.footer-brand {
+  color: #1d2922;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  display: inline-flex;
+}
+.site-footer .brand-mark {
+  color: #21372d;
+  flex: none;
+  width: 39px;
+  height: 39px;
+}
+.site-footer .brand-mark svg {
+  width: 100%;
+  display: block;
+}
+.site-footer .brand-copy {
+  gap: 4px;
+  display: grid;
+}
+.site-footer .brand-copy strong {
+  letter-spacing: -0.035em;
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+}
+.site-footer .brand-association {
+  color: var(--muted);
+  letter-spacing: -0.035em;
+  font-size: 15px;
+}
+.site-footer .brand-local {
+  white-space: nowrap;
+}
+.footer-links {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 24px;
+  display: flex;
+}
+.footer-links a {
+  color: #1d2922;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+}
+.footer-links a:hover {
+  color: #687e31;
+}
+.footer-links a[aria-current="page"] {
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+.site-footer a:focus-visible {
+  outline-offset: 4px;
+  outline: 2px solid #829b3f;
+}
+@media (width>=1500px) {
+  .site-footer {
+    padding-left: max(6.2%, 50% - 675px);
+    padding-right: max(6.2%, 50% - 675px);
+  }
+}
+@media (max-width: 760px) {
+  .site-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 28px 5%;
+  }
+  .footer-identity .brand-stamp,
+  .footer-links .footer-contact {
+    display: none;
+  }
+  .footer-identity,
+  .footer-brand {
+    min-width: 0;
+  }
+  .footer-links {
+    flex-direction: column;
+    align-items: flex-end;
+    align-self: center;
+    flex-shrink: 0;
+    gap: 0;
+    margin-left: 0;
+  }
+  .footer-links a:not(.footer-contact) {
+    min-height: 20px;
+    justify-content: flex-end;
+  }
+  .site-footer .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+  .site-footer .brand-copy strong,
+  .site-footer .brand-association {
+    font-size: 12px;
+  }
+}
+</style>
+  </head>
+  <body>
+    <header class="site-header">
+  <div class="brand-identity">
+    <a class="brand" href="/website-svog-pyrbaum-dev/" aria-label="Ortsgruppe Pyrbaum e. V. – Startseite">
+      <span class="brand-mark" aria-hidden="true"
+  ><svg viewBox="0 0 48 48" fill="none">
+    <path
+      d="M24 41c-8.1 0-14-4.8-14-11.2 0-4.1 2.8-7 6.2-7 3.2 0 4.7 2.8 7.8 2.8s4.6-2.8 7.8-2.8c3.4 0 6.2 2.9 6.2 7C38 36.2 32.1 41 24 41Z"
+      fill="currentColor"
+    ></path>
+    <ellipse
+      cx="9.5"
+      cy="17.5"
+      rx="4.3"
+      ry="5.6"
+      transform="rotate(-23 9.5 17.5)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="19.3"
+      cy="10.6"
+      rx="4.2"
+      ry="5.4"
+      transform="rotate(-8 19.3 10.6)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="29"
+      cy="10.6"
+      rx="4.2"
+      ry="5.4"
+      transform="rotate(8 29 10.6)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="38.5"
+      cy="17.5"
+      rx="4.3"
+      ry="5.6"
+      transform="rotate(23 38.5 17.5)"
+      fill="currentColor"
+    ></ellipse></svg
+></span>
+
+      <span class="brand-copy">
+        <span class="brand-association">Verein für dt. Schäferhunde</span>
+        <span class="brand-local"><strong>Ortsgruppe Pyrbaum e. V.</strong></span>
+      </span>
+    </a>
+    <span class="brand-stamp"><span>seit</span> <span>1984</span></span>
+  </div>
+  <details class="site-menu">
+    <summary aria-label="Menü">
+      <svg class="menu-icon" viewBox="0 0 22 15.2" fill="none" aria-hidden="true">
+        <path d="M1.2 1.2h19.6M1.2 7.6h19.6M1.2 14h19.6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+      </svg>
+    </summary>
+    <nav id="site-navigation" aria-label="Hauptnavigation">
+      <a href="/website-svog-pyrbaum-dev/#angebot">Unser Sport</a>
+      <a href="/website-svog-pyrbaum-dev/#verein">Der Verein</a>
+      <a href="/website-svog-pyrbaum-dev/#training">Trainingszeiten</a>
+      <a href="/website-svog-pyrbaum-dev/#termine">Termine</a>
+      <a href="/website-svog-pyrbaum-dev/#news">News</a>
+      <a class="mobile-menu-contact" href="/website-svog-pyrbaum-dev/kontakt" data-contact-dialog="Kontakt &amp; Anfahrt">Kontakt</a>
+      <a href="/website-svog-pyrbaum-dev/impressum" data-imprint-dialog>Impressum</a>
+      <a href="/website-svog-pyrbaum-dev/datenschutz" data-privacy-dialog>Datenschutz</a>
+    </nav>
+  </details>
+  <a class="header-cta" href="/website-svog-pyrbaum-dev/kontakt" data-contact-dialog="Kontakt &amp; Anfahrt">Kontakt</a>
+</header>
+<script src="/website-svog-pyrbaum-dev/js/header.js" defer></script>
+
+    <main>
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="content-wrap">
+          <p class="eyebrow"><span></span> UNSER SPORT · IGP</p>
+          <h1 id="page-title">
+            IGP-Hundesport –<br /><em>Teamarbeit, Vertrauen</em><br />und
+            Leidenschaft
+          </h1>
+          <p class="lead">
+            Der IGP-Hundesport (Internationale Gebrauchshundeprüfung) ist eine
+            vielseitige und anspruchsvolle Hundesportart, bei der Mensch und
+            Hund zu einem echten Team zusammenwachsen. Im Mittelpunkt stehen
+            Vertrauen, gegenseitiger Respekt, Konzentration und eine harmonische
+            Zusammenarbeit.
+          </p>
+        </div>
+      </section>
+      <section
+        class="disciplines content-wrap"
+        aria-labelledby="disciplines-title"
+      >
+        <div class="section-label"><span>01</span> DIE DISZIPLINEN</div>
+        <div class="section-content">
+          <h2 id="disciplines-title">
+            Drei Disziplinen.<br />Ein starkes <em>Team.</em>
+          </h2>
+          <p class="section-intro">
+            Der Sport besteht aus drei abwechslungsreichen Disziplinen:
+          </p>
+          <article class="discipline">
+            <div class="discipline-number">A</div>
+            <div>
+              <h3>Abteilung A – Fährtenarbeit</h3>
+              <p>
+                Der Hund folgt einer gelegten Spur und sucht konzentriert und
+                präzise nach Gegenständen, die auf der Fährte abgelegt wurden.
+                Hier sind vor allem Nasenleistung, Ausdauer und Ruhe gefragt.
+              </p>
+            </div>
+          </article>
+          <article class="discipline">
+            <div class="discipline-number">B</div>
+            <div>
+              <h3>Abteilung B – Unterordnung</h3>
+              <p>
+                Präzision, Aufmerksamkeit und Gehorsam stehen im Vordergrund. Ob
+                Fußarbeit, Sitz, Platz, Abrufen oder Apportieren – der Hund
+                zeigt, wie aufmerksam und freudig er mit seinem Menschen
+                zusammenarbeitet.
+              </p>
+            </div>
+          </article>
+          <article class="discipline">
+            <div class="discipline-number">C</div>
+            <div>
+              <h3>Abteilung C – Schutzdienst</h3>
+              <p>
+                Hier kann der Hund seine natürlichen Triebe und Anlagen unter
+                kontrollierten Bedingungen zeigen. Gehorsam, Selbstbeherrschung,
+                Belastbarkeit und ein sicheres Griffverhalten sind entscheidend.
+                Der Hund lernt, auch in anspruchsvollen Situationen jederzeit
+                ansprechbar zu bleiben.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="club-training" aria-labelledby="training-title">
+        <div class="content-wrap training-layout">
+          <div class="section-label"><span>02</span> BEI UNS IM VEREIN</div>
+          <div class="training-copy">
+            <p class="eyebrow"><span></span> UNSER TRAINING IM VEREIN</p>
+            <h2 id="training-title">
+              Gemeinsam lernen.<br />Als Team <em>wachsen.</em>
+            </h2>
+            <p>
+              In unserem Verein konzentrieren wir uns auf die beiden Disziplinen
+              Fährtenarbeit und Unterordnung. Mit viel Engagement, Fachwissen
+              und Freude am Hundesport trainieren wir gemeinsam an den
+              individuellen Fähigkeiten unserer Hunde. Dabei legen wir Wert auf
+              eine fundierte Ausbildung, gegenseitiges Lernen und ein
+              harmonisches Miteinander.
+            </p>
+            <p>
+              IGP ist weit mehr als das Erlernen einzelner Übungen. Es ist ein
+              Zusammenspiel aus körperlicher und geistiger Auslastung,
+              konsequentem Training und einer vertrauensvollen Bindung zwischen
+              Mensch und Hund.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="together content-wrap"
+        aria-label="Gemeinsam über sich hinauswachsen"
+      >
+        <p>
+          „Dabei geht es nicht darum, dass der Hund einfach nur Kommandos
+          ausführt. Vielmehr wachsen beide gemeinsam an ihren Aufgaben, lernen
+          voneinander und entwickeln sich als Team weiter.“
+        </p>
+        <strong
+          >IGP-Hundesport bedeutet Leidenschaft, Herausforderung und
+          Zusammenhalt – und vor allem die Freude daran, gemeinsam mit seinem
+          Hund über sich hinauszuwachsen.</strong
+        ><a class="button" href="/website-svog-pyrbaum-dev/kontakt"
+          >Lernt uns kennen <span class="link-arrow" aria-hidden="true">→</span></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="footer-identity brand-identity">
+    <a class="footer-brand" href="/website-svog-pyrbaum-dev/" aria-label="Zurück zur Startseite">
+      <span class="brand-mark" aria-hidden="true"
+  ><svg viewBox="0 0 48 48" fill="none">
+    <path
+      d="M24 41c-8.1 0-14-4.8-14-11.2 0-4.1 2.8-7 6.2-7 3.2 0 4.7 2.8 7.8 2.8s4.6-2.8 7.8-2.8c3.4 0 6.2 2.9 6.2 7C38 36.2 32.1 41 24 41Z"
+      fill="currentColor"
+    ></path>
+    <ellipse
+      cx="9.5"
+      cy="17.5"
+      rx="4.3"
+      ry="5.6"
+      transform="rotate(-23 9.5 17.5)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="19.3"
+      cy="10.6"
+      rx="4.2"
+      ry="5.4"
+      transform="rotate(-8 19.3 10.6)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="29"
+      cy="10.6"
+      rx="4.2"
+      ry="5.4"
+      transform="rotate(8 29 10.6)"
+      fill="currentColor"
+    ></ellipse>
+    <ellipse
+      cx="38.5"
+      cy="17.5"
+      rx="4.3"
+      ry="5.6"
+      transform="rotate(23 38.5 17.5)"
+      fill="currentColor"
+    ></ellipse></svg
+></span>
+
+      <span class="brand-copy">
+        <span class="brand-association">Verein für dt. Schäferhunde</span>
+        <span class="brand-local"><strong>Ortsgruppe Pyrbaum e. V.</strong></span>
+      </span>
+    </a>
+    <span class="brand-stamp"><span>seit</span> <span>1984</span></span>
+  </div>
+  <nav class="footer-links" aria-label="Footer-Navigation">
+    <a class="footer-contact" href="/website-svog-pyrbaum-dev/kontakt" data-contact-dialog="Kontakt &amp; Anfahrt">Kontakt <span class="link-arrow" aria-hidden="true">→</span></a>
+    <a href="/website-svog-pyrbaum-dev/impressum" data-imprint-dialog>Impressum</a>
+    <a href="/website-svog-pyrbaum-dev/datenschutz" data-privacy-dialog>Datenschutz</a>
+  </nav>
+</footer>
+<dialog class="imprint-dialog" aria-labelledby="imprint-dialog-title">
+  <div class="imprint-dialog-header">
+    <h2 id="imprint-dialog-title">Impressum</h2>
+    <button type="button" class="imprint-dialog-close" aria-label="Dialog schließen" autofocus>&times;</button>
+  </div>
+  <iframe class="imprint-dialog-content" title="Impressum"></iframe>
+</dialog>
+<script src="/website-svog-pyrbaum-dev/js/imprint-dialog.js" defer></script>
+
+  </body>
+</html>
